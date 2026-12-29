@@ -53,7 +53,7 @@ page = f'''<!doctype html>
 <section class="wrap" id="stations"><h2>Stations</h2>{contents}</section>
 {"".join(map(station, S))}
 </main>
-<footer><div class="wrap"><p>Paintings and verse by John G. Phillips. The verses are transcribed from his typescript with his spelling kept. Dates are those painted on the pictures; where one is only partly legible, just the month is given. A word in [square brackets] is lost in the binding and has been guessed.</p><p><a href="#top">Back to the cover</a></p></div></footer>
+<footer><div class="wrap"><p>Paintings and verse by John G. Phillips.</p><p><a href="#top">Back to the cover</a></p></div></footer>
 <script>
 const buttons=document.querySelectorAll('[data-reveal]');
 buttons.forEach(b=>b.onclick=()=>{{const on=document.body.classList.toggle('reveal');
