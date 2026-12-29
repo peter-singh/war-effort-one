@@ -1,0 +1,68 @@
+@font-face{font-family:"Courier Prime";src:url(fonts/courier-prime-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(fonts/courier-prime-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--paper:#e6e7e3;--card:#f5f5f1;--type:#25272c;--soft:#565a62;--ink:#1f449f;
+ --rules:linear-gradient(90deg,var(--ink) 0 2px,#0000 2px 24px,var(--ink) 24px 25px,#0000 25px 32px,var(--ink) 32px 33px,#0000 33px 54px,var(--ink) 54px 56px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:3.5rem}
+body{margin:0;background:var(--paper);color:var(--type);font:400 1.0625rem/1.5 "Courier Prime",Courier,monospace}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--ink);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+button{font:inherit;color:var(--card);background:var(--ink);border:0;padding:.7rem 1.1rem;cursor:pointer}
+button:hover{background:#16347d}
+.rules{width:56px;background:var(--rules);flex:none}
+.wrap{max-width:86rem;margin:auto;padding-inline:clamp(1.1rem,4vw,3rem)}
+
+.bar{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid #b9bdc4}
+.bar .wrap{display:flex;gap:1.5rem;align-items:center;min-height:3rem}
+.bar a{padding-block:.6rem}
+.bar button{margin-left:auto;background:none;color:var(--ink);padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em}
+
+.cover{display:grid;grid-template-columns:minmax(0,1fr) 56px;column-gap:clamp(1.5rem,5vw,5rem)}
+.cover>.rules{height:clamp(3rem,9vh,6rem)}
+.cover h1{grid-column:1/-1;margin:clamp(1rem,3vh,2rem) 0}
+.cover h1 img{width:min(100%,58rem)}
+.cover .rules.long{grid-column:2;height:auto}
+.front{padding-block:clamp(1rem,4vh,3rem) clamp(3rem,9vh,6rem);display:grid;grid-template-columns:minmax(0,24rem) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+.front>img{width:100%;box-shadow:0 1px 3px #0004}
+.byline{width:min(100%,25rem);margin-bottom:2.5rem}
+.front p{max-width:36rem;margin:0 0 1.2rem}
+
+.slips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:2rem;padding-block:0 5rem}
+.slip{background:var(--card);padding:2rem;border:2px solid var(--ink);box-shadow:5px 5px 0 -1px var(--card),5px 5px 0 0 var(--ink)}
+.slip p{margin:0 0 1rem}.slip .in{padding-left:2.5ch}
+.slip.plain{border:0;box-shadow:0 1px 4px #0003}
+
+h2{font-size:1.5rem;margin:0 0 1.5rem}
+h3{font-size:1.0625rem;margin:0 0 .8rem}
+.year{margin-bottom:2.5rem}
+.year ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(8rem,1fr));gap:1.4rem 1rem}
+.year a{display:block;font-size:.95rem;line-height:1.25;text-decoration:none}
+.year a:hover{text-decoration:underline}
+.year img{width:100%;aspect-ratio:5/7;object-fit:cover;margin-bottom:.45rem;box-shadow:0 1px 2px #0004}
+
+.station{border-top:1px solid #b9bdc4;padding-block:clamp(2rem,6vh,4rem)}
+.station .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(1.5rem,5vw,4.5rem)}
+.page{display:flex;flex-direction:column;min-width:0}
+.page .rules{margin-left:1.6rem;height:4rem}
+.page .rules.long{height:auto;flex:1;min-height:4rem}
+.page header{display:flex;gap:2ch;align-items:baseline;flex-wrap:wrap;margin-bottom:1.6rem}
+.page h2{margin:0;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em}
+.page time,.page .n{color:var(--soft)}
+.verse{margin:2rem 0}
+.verse p{margin:0 0 1.4em}.verse p:last-child{margin:0}
+.verse span{display:block;padding-left:3ch;text-indent:-3ch;white-space:pre-wrap}
+.verse b{font-weight:400}
+.reveal .verse b{font-weight:700;color:var(--ink)}
+.plate img{height:min(86vh,1040px);width:auto;box-shadow:0 1px 3px #0004}
+footer{border-top:1px solid #b9bdc4;padding-block:3rem 4rem}
+footer p{max-width:42rem}
+
+@media (max-width:860px){
+ .front{grid-template-columns:1fr}.front>img{max-width:22rem}
+ .station .wrap{grid-template-columns:1fr}.plate{order:-1}
+ .plate img{width:100%;height:auto}.page .rules.long{flex:none;height:4rem}
+ .year ol{grid-template-columns:repeat(auto-fill,minmax(6.2rem,1fr))}
+}
+@media (max-width:480px){body{font-size:1rem}.bar .wrap{gap:1rem;font-size:.9rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
