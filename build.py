@@ -37,7 +37,7 @@ page = f'''<!doctype html>
 <meta name="description" content="A book of illustrations and near verse by John G. Phillips: 39 watercolours and acrostic verses from his wartime years in the R.A.F.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="style.css"></head><body>
-<nav class="bar"><div class="wrap"><a href="#top">Cover</a><a href="#stations">Stations</a><button type="button" data-reveal aria-pressed="false">Show acrostics</button></div></nav>
+<nav class="bar"><div class="wrap"><a href="#top">Cover</a><a href="#stations">Stations</a></div></nav>
 <main id="top">
 <div class="wrap cover"><div></div><div class="rules"></div>
 <h1><img src="img/title.png" width="1336" height="192" alt="War Effort One"></h1>
@@ -48,16 +48,13 @@ page = f'''<!doctype html>
 <div class="rules long"></div></div>
 <div class="wrap slips">
 <div class="slip"><p>The dedication up above might once have done:<br><span class="in">It certainly no longer can.</span><br>And so, I dedicate the book anew,<br><span class="in">With all my love -</span></p><p style="text-align:right;margin:0">to Ann.</p></div>
-<div class="slip plain"><p>The first letter of each line spells out the name of the station!</p><button type="button" data-reveal aria-pressed="false">Show acrostics</button></div>
+<div class="slip plain"><p style="margin:0">The first letter of each line spells out the name of the station!</p></div>
 </div>
 <section class="wrap" id="stations"><h2>Stations</h2>{contents}</section>
 {"".join(map(station, S))}
 </main>
 <footer><div class="wrap"><p>Paintings and verse by John G. Phillips.</p><p><a href="#top">Back to the cover</a></p></div></footer>
 <script>
-const buttons=document.querySelectorAll('[data-reveal]');
-buttons.forEach(b=>b.onclick=()=>{{const on=document.body.classList.toggle('reveal');
- buttons.forEach(x=>{{x.setAttribute('aria-pressed',on);x.textContent=on?'Hide acrostics':'Show acrostics'}})}});
 // left / right arrow keys turn the page
 addEventListener('keydown',ev=>{{if(ev.altKey||ev.ctrlKey||ev.metaKey||!/^Arrow(Left|Right)$/.test(ev.key))return;
  const all=[...document.querySelectorAll('.station')],y=70;

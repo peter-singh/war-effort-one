@@ -8,15 +8,12 @@ body{margin:0;background:var(--paper);color:var(--type);font:400 1.0625rem/1.5 "
 img{display:block;max-width:100%;height:auto}
 a{color:var(--ink);text-underline-offset:.2em}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-button{font:inherit;color:var(--card);background:var(--ink);border:0;padding:.7rem 1.1rem;cursor:pointer}
-button:hover{background:#16347d}
 .rules{width:56px;background:var(--rules);flex:none}
 .wrap{max-width:86rem;margin:auto;padding-inline:clamp(1.1rem,4vw,3rem)}
 
 .bar{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid #b9bdc4}
 .bar .wrap{display:flex;gap:1.5rem;align-items:center;min-height:3rem}
 .bar a{padding-block:.6rem}
-.bar button{margin-left:auto;background:none;color:var(--ink);padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em}
 
 .cover{display:grid;grid-template-columns:minmax(0,1fr) 56px;column-gap:clamp(1.5rem,5vw,5rem)}
 .cover>.rules{height:clamp(3rem,9vh,6rem)}
@@ -31,7 +28,7 @@ button:hover{background:#16347d}
 .slips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:2rem;padding-block:0 5rem}
 .slip{background:var(--card);padding:2rem;border:2px solid var(--ink);box-shadow:5px 5px 0 -1px var(--card),5px 5px 0 0 var(--ink)}
 .slip p{margin:0 0 1rem}.slip .in{padding-left:2.5ch}
-.slip.plain{border:0;box-shadow:0 1px 4px #0003}
+.slip.plain{align-self:start;border:0;box-shadow:0 1px 4px #0003}
 
 h2{font-size:1.5rem;margin:0 0 1.5rem}
 h3{font-size:1.0625rem;margin:0 0 .8rem}
@@ -52,8 +49,7 @@ h3{font-size:1.0625rem;margin:0 0 .8rem}
 .verse{margin:2rem 0}
 .verse p{margin:0 0 1.4em}.verse p:last-child{margin:0}
 .verse span{display:block;padding-left:3ch;text-indent:-3ch;white-space:pre-wrap}
-.verse b{font-weight:400}
-.reveal .verse b{font-weight:700;color:var(--ink)}
+.verse b{font-weight:700;color:var(--ink)}
 .plate img{height:min(86vh,1040px);width:auto;box-shadow:0 1px 3px #0004}
 footer{border-top:1px solid #b9bdc4;padding-block:3rem 4rem}
 footer p{max-width:42rem}
